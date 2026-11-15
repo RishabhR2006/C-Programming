@@ -10,7 +10,7 @@ int main(){
     scanf("%d", &int2);
 
     int div = int1/int2;
-    float floatdiv = int1/int2;
+    float floatdiv = (float)int1/int2;
 
     printf("The integer division of both the numbers is: %d \n", div);
 

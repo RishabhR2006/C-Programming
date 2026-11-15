@@ -11,7 +11,7 @@ int main(){
     printf("Enter the text to be recorded as character:\n");
     scanf(" %c", &char1);
 
-    if(char1==string1){
+    if(strlen(string1)==1 && string1[0]==char1){
         printf("They are equal\n");
     }
     else{
